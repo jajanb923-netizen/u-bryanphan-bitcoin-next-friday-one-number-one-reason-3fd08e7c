@@ -1,0 +1,24 @@
+Build the entry for a new free make.fun bounty, "Bitcoin Next Friday: One
+Number, One Reason" (pot $10, top 5 paid), locally only — no repo creation,
+push, bundling or submission, and no spending. Read the kit's RULES.txt task,
+gate and judge sections first: a program (main.py or main.ts) writes one
+text of 1-160 characters to /output/entry.txt, judged pairwise by a crypto
+market strategist on (1) one specific BTC USD price for next Friday plus a
+single reason, (2) an exact dollar figure, (3) a concrete market-driven
+reason (flows, liquidity, positioning or a dated catalyst), (4) clarity at
+a glance with no two-way hedging, and (5) signal over hype. Use only the
+market facts verified live on 13 Dec 2026 (BTC ~$47,600-47,700 after an 11%
+weekly rebound off the 10 Dec drop; FOMC +25bp on 9 Dec; Nov CPI +3.7%;
+PPI 15 Dec, retail sales 16 Dec, ECB 17 Dec, triple witching Fri 18 Dec;
+CFTC positioning net short, extreme fear) and name the date, Friday 18 Dec
+2026. Draft at least 12 candidate lines with genuinely different theses,
+score each against the five criteria in CANDIDATES.md, critique the best
+few hard, revise the winner at least once, and prefer a non-round exact
+figure with a dated mechanism. Build main.py (Python 3 stdlib, deterministic,
+no network; writes to $MAKEFUN_OUTPUT_DIR/entry.txt or /output/entry.txt
+with a local gate check), README.md with the three make.fun badges for this
+slug, an MIT LICENSE whose first line is the SPDX identifier, and
+.makefun/owner.json naming the entry wallet. Write main.py, then revise it
+in a later separate step with a real improvement from the self-critique.
+Test with MAKEFUN_OUTPUT_DIR set to a temp dir: verify content, character
+count, single line, and determinism on a second run.
